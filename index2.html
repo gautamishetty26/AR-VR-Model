@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Konark Sun Temple — Sketchfab Models</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Karla:wght@400;500;700&display=swap');
+  :root{
+    --gold:#d4a856; --ember:#9c4a2c; --bg:#0f0d0e; --panel:#1a1517;
+    --text:#f0ece8; --dim:#c2b8bc;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:'Karla',sans-serif; padding:34px 26px 60px; }
+  header{max-width:1100px; margin:0 auto 24px;}
+  #eyebrow{font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:6px;}
+  h1{font-family:'Cinzel',serif; font-weight:600; font-size:28px; margin:0 0 10px;}
+  p.lede{color:var(--dim); font-size:14px; max-width:680px; line-height:1.6;}
+  .callout{
+    max-width:680px; font-size:12.5px; line-height:1.6; color:var(--dim);
+    background:rgba(212,168,86,0.08); border:1px solid rgba(212,168,86,0.28);
+    border-radius:10px; padding:14px 16px; margin-top:16px;
+  }
+  .callout b{color:var(--gold);}
+  .grid{ max-width:1100px; margin:30px auto 0; display:grid; grid-template-columns:repeat(auto-fit, minmax(340px,1fr)); gap:24px; }
+  .card{ background:var(--panel); border:1px solid rgba(212,168,86,0.2); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .embed-wrap{position:relative; width:100%; padding-top:75%; background:#000;}
+  .embed-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+  .card-body{padding:18px 20px 22px;}
+  .card-body h3{font-family:'Cinzel',serif; font-size:17px; margin:0 0 6px; color:var(--text); font-weight:600;}
+  .card-body p{font-size:12.5px; color:var(--dim); line-height:1.6; margin:0 0 10px;}
+  .meta{font-size:10.5px; color:var(--gold); letter-spacing:0.5px; text-transform:uppercase; margin-bottom:6px; display:flex; gap:8px; flex-wrap:wrap;}
+  .flag{ display:inline-block; font-size:10px; letter-spacing:0.3px; font-weight:700; padding:2px 8px; border-radius:20px; margin-bottom:8px;}
+  .flag.uncertain{ background:rgba(212,168,86,0.15); color:var(--gold); border:1px solid rgba(212,168,86,0.35);}
+  .flag.ai{ background:rgba(156,74,44,0.18); color:#e0917a; border:1px solid rgba(156,74,44,0.4);}
+  a.src{font-size:11.5px; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(212,168,86,0.4);}
+  a.src:hover{color:var(--text);}
+  footer{max-width:1100px; margin:36px auto 0; font-size:11.5px; color:var(--dim); line-height:1.6; border-top:1px solid rgba(212,168,86,0.15); padding-top:18px;}
+</style>
+</head>
+<body>
+<header>
+  <div id="eyebrow">Sketchfab · honest labels, not scans</div>
+  <h1>Konark Sun Temple — What's Actually on Sketchfab</h1>
+  <p class="lede">There is no photogrammetry or laser scan of the real ruins publicly available. Below is the most detailed human-made 3D reconstruction I could verify, plus a close-up wheel study. Both are third-party artist interpretations, not captures of the actual stone.</p>
+  <div class="callout">
+    <b>What I'm not including:</b> Sketchfab also has an explicitly AI-generated version of this same subject (made with Meshy AI) and a couple of undocumented low-detail models from the same uploader who made that AI one — likely also AI outputs despite lacking the label. I'm leaving those out since they're not meaningfully more "real" than the procedural model I already built you.
+  </div>
+</header>
+ 
+<div class="grid">
+ 
+  <div class="card">
+    <div class="embed-wrap">
+      <iframe title="Sun Temple Konark" src="https://sketchfab.com/models/6cc905be2ae34e8091eb1eaa84a17738/embed?ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+    </div>
+    <div class="card-body">
+      <span class="flag uncertain">Capture method unconfirmed</span>
+      <div class="meta"><span>901.6k triangles</span><span>·</span><span>Not tagged AI-generated</span></div>
+      <h3>Sun Temple, Konark — full complex</h3>
+      <p>By far the most detailed Konark model on Sketchfab: high poly count, visible wheel and pillar detail, not flagged under Sketchfab's AI-generated filter. Most likely a manually built architectural CG reconstruction rather than a scan of the actual stone — the uploader gives no source or capture notes, so treat the fine detail as an artist's interpretation, not ground truth.</p>
+      <a class="src" href="https://sketchfab.com/3d-models/sun-temple-konark-6cc905be2ae34e8091eb1eaa84a17738" target="_blank" rel="noopener">View on Sketchfab ↗</a>
+    </div>
+  </div>
+ 
+  <div class="card">
+    <div class="embed-wrap">
+      <iframe title="Konark Wheel" src="https://sketchfab.com/models/8b7031fabd2a4db1a6cf1c04df1d7153/embed?ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+    </div>
+    <div class="card-body">
+      <span class="flag uncertain">Capture method unconfirmed</span>
+      <div class="meta"><span>Wheel detail study</span></div>
+      <h3>Konark Wheel — close-up study</h3>
+      <p>A standalone model of one of the temple's famous carved stone wheels. Useful if you specifically want to inspect wheel geometry up close rather than the whole complex. Same caveat: no confirmed capture method, likely hand-modeled.</p>
+      <a class="src" href="https://sketchfab.com/3d-models/konark-wheel-8b7031fabd2a4db1a6cf1c04df1d7153" target="_blank" rel="noopener">View on Sketchfab ↗</a>
+    </div>
+  </div>
+ 
+</div>
+ 
+<footer>
+  If an embed above fails to load, the "View on Sketchfab" link is the reliable fallback. Given the gap between what exists online and what you're actually after, the most "real" ingredients I've found across this whole search remain the genuine photogrammetry pieces from Hampi (the Stone Chariot and Narasimha statue) and the Kerala temple pillars — all confirmed real captures, unlike anything found for Konark specifically.
+</footer>
+ 
+</body>
+</html>
