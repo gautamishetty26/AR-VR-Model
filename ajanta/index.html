@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ajanta Caves — Real 3D Scans</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Karla:wght@400;500;700&display=swap');
+  :root{
+    --gold:#c9a04a; --ember:#8a4a2c; --bg:#100d0a; --panel:#1a1510;
+    --text:#f2ece0; --dim:#c3b79f;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:'Karla',sans-serif; padding:34px 26px 60px; }
+  header{max-width:1100px; margin:0 auto 24px;}
+  #eyebrow{font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:6px;}
+  h1{font-family:'Cinzel',serif; font-weight:600; font-size:28px; margin:0 0 10px;}
+  p.lede{color:var(--dim); font-size:14px; max-width:680px; line-height:1.6;}
+  .callout{
+    max-width:680px; font-size:12.5px; line-height:1.6; color:var(--dim);
+    background:rgba(201,160,74,0.08); border:1px solid rgba(201,160,74,0.28);
+    border-radius:10px; padding:14px 16px; margin-top:16px;
+  }
+  .callout b{color:var(--gold);}
+  .grid{ max-width:1100px; margin:30px auto 0; display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:24px; }
+  .card{ background:var(--panel); border:1px solid rgba(201,160,74,0.2); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .embed-wrap{position:relative; width:100%; padding-top:75%; background:#000;}
+  .embed-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+  .card-body{padding:18px 20px 22px;}
+  .card-body h3{font-family:'Cinzel',serif; font-size:16px; margin:0 0 6px; color:var(--text); font-weight:600;}
+  .card-body p{font-size:12.5px; color:var(--dim); line-height:1.6; margin:0 0 10px;}
+  .meta{font-size:10.5px; color:var(--gold); letter-spacing:0.5px; text-transform:uppercase; margin-bottom:6px; display:flex; gap:8px; flex-wrap:wrap;}
+  .flag{ display:inline-block; font-size:10px; letter-spacing:0.3px; font-weight:700; padding:2px 8px; border-radius:20px; margin-bottom:8px;}
+  .flag.confirmed{ background:rgba(90,140,90,0.18); color:#a7d3a7; border:1px solid rgba(90,140,90,0.4);}
+  .flag.note{ background:rgba(201,160,74,0.15); color:var(--gold); border:1px solid rgba(201,160,74,0.35);}
+  a.src{font-size:11.5px; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(201,160,74,0.4);}
+  a.src:hover{color:var(--text);}
+  footer{max-width:1100px; margin:36px auto 0; font-size:11.5px; color:var(--dim); line-height:1.6; border-top:1px solid rgba(201,160,74,0.15); padding-top:18px;}
+</style>
+</head>
+<body>
+<header>
+  <div id="eyebrow">Real photogrammetry · Maharashtra, India</div>
+  <h1>Ajanta Caves — Real 3D Scans</h1>
+  <p class="lede">Unlike Konark, this one has genuine photogrammetry captures available — of individual carvings and sculpture from the caves, plus a substantial scan of the nearby Ellora complex. No single scan covers a full cave interior yet, but every piece below is a real capture, not an AI or hand-built guess.</p>
+</header>
+ 
+<div class="grid">
+ 
+  <div class="card">
+    <div class="embed-wrap">
+      <iframe title="Wall statue at Ajanta" src="https://sketchfab.com/models/8868d38ca61b4a5b8dc8f559a343cb3d/embed?ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+    </div>
+    <div class="card-body">
+      <span class="flag confirmed">Confirmed photogrammetry</span>
+      <div class="meta"><span>500k triangles</span><span>·</span><span>Agisoft Metashape</span></div>
+      <h3>Wall Statue, Ajanta Caves</h3>
+      <p>A real carved wall statue scanned directly at the caves — genuine rock-cut relief detail, not a reconstruction. Zoom in on the surface and the tool marks and stone grain are actual capture data.</p>
+      <a class="src" href="https://sketchfab.com/3d-models/wall-statue-at-ajanta-8868d38ca61b4a5b8dc8f559a343cb3d" target="_blank" rel="noopener">View on Sketchfab ↗</a>
+    </div>
+  </div>
+ 
+  <div class="card">
+    <div class="embed-wrap">
+      <iframe title="Bodhisattva Padmapani" src="https://sketchfab.com/models/932f8e35b6d345809badc91da7bff44f/embed?ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+    </div>
+    <div class="card-body">
+      <span class="flag note">Real scan, of a replica</span>
+      <div class="meta"><span>83 source photos</span><span>·</span><span>Cave 1 subject</span></div>
+      <h3>Bodhisattva Padmapani</h3>
+      <p>Genuine photogrammetry (83 photos, documented camera settings) — but of a basalt sculptural interpretation of Ajanta Cave 1's famous Padmapani mural, not a scan of the original 5th-century painting itself. Worth including since the mural is one of Ajanta's most recognisable images.</p>
+      <a class="src" href="https://sketchfab.com/3d-models/bodhisattva-padmapani-932f8e35b6d345809badc91da7bff44f" target="_blank" rel="noopener">View on Sketchfab ↗</a>
+    </div>
+  </div>
+ 
+  <div class="card">
+    <div class="embed-wrap">
+      <iframe title="Ellora Caves, India" src="https://sketchfab.com/models/1a5ec1e212f9451e80dc051e97164d17/embed?ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+    </div>
+    <div class="card-body">
+      <span class="flag confirmed">Confirmed photogrammetry</span>
+      <div class="meta"><span>3d-scan</span><span>·</span><span>Kailasa Temple</span></div>
+      <h3>Ellora Caves — Kailasa Temple</h3>
+      <p>Not Ajanta, but its sister UNESCO site an hour away, and usually visited together. This scan covers the Kailasa Temple at Cave 16 — the largest single monolithic rock excavation in the world, carved top-down from one basalt cliff.</p>
+      <a class="src" href="https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17" target="_blank" rel="noopener">View on Sketchfab ↗</a>
+    </div>
+  </div>
+ 
+</div>
+ 
+<footer>
+  All three come from independent uploaders (sikandarsidhu, Ana_Marta_Rodriguez_Regueras, GSXNet) with documented capture methods — the strongest evidence bar I've applied across every site in this thread. If you want a full explorable cave interior along the lines of the Hampi or Konark builds, I'd need to construct that procedurally (painted ceiling panels, chaitya-hall pillars, the horseshoe-arch facades) using these real scans as detail reference, the same way I did for Padmanabhapuram. Want me to build that next?
+</footer>
+ 
+</body>
+</html>
+ 
